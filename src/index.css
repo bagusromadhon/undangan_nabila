@@ -1,0 +1,57 @@
+:root {
+  --color-primary: #ff1493; /* Deep Pink */
+  --color-secondary: #ff69b4; /* Hot Pink */
+  --color-tertiary: #ffb6c1; /* Light Pink */
+  --color-accent: #9400d3; /* Dark Violet */
+  --color-highlight: #ff00ff; /* Magenta */
+  --color-background: #fff0f5; /* Lavender Blush */
+  --color-text: #4a004a; /* Dark magenta */
+  --color-white: #ffffff;
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Quicksand', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent; /* Remove tap highlight on mobile */
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  overflow-x: hidden; /* Only hide horizontal scroll */
+  background: linear-gradient(-45deg, #ff9a9e, #fecfef, #ffc3a0, #ffafbd);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 800;
+}
+
+/* App container */
+.app-container {
+  min-height: 100vh;
+  position: relative;
+  width: 100vw;
+}
+
+/* Glassmorphism utility with more glow */
+.glass {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 8px 32px 0 rgba(255, 20, 147, 0.3), inset 0 0 15px rgba(255, 255, 255, 0.8);
+  border-radius: 24px;
+}

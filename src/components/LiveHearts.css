@@ -1,0 +1,44 @@
+.live-hearts-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin-top: 20px;
+}
+
+.btn-blast {
+  background: linear-gradient(45deg, #ff1493, #ff69b4);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(255, 20, 147, 0.4);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 10;
+}
+
+.btn-icon {
+  font-size: 1.5rem;
+}
+
+.blast-hint {
+  font-size: 0.8rem;
+  color: var(--color-accent);
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.flying-heart {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  font-size: 30px;
+  pointer-events: none;
+  z-index: 1;
+}

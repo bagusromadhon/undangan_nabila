@@ -1,0 +1,92 @@
+.dresscode-container {
+  padding: 30px 20px;
+}
+
+.dresscode-title {
+  color: var(--color-primary);
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.dresscode-subtitle {
+  color: var(--color-accent);
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+}
+
+.clothes-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.showcase-item {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.donot-item {
+  background: rgba(255, 240, 240, 0.9);
+  border: 2px solid #ff4444;
+}
+
+.illustration-wrapper {
+  position: relative;
+  width: 120px;
+  height: 150px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.donot-wrapper {
+  margin-bottom: 5px;
+}
+
+.dress-illustration {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.grayscale-kid {
+  filter: grayscale(40%) contrast(120%);
+}
+
+.cross-mark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 80px;
+  color: #ff4444;
+  opacity: 0.9;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  z-index: 2;
+}
+
+.status-yes {
+  color: #34a853;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.status-no {
+  color: #ff4444;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.small-text {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 5px;
+}

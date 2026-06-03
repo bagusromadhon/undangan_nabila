@@ -1,0 +1,83 @@
+.guestbook-container {
+  padding: 30px 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.guestbook-title {
+  color: var(--color-primary);
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.guestbook-subtitle {
+  color: var(--color-text);
+  font-size: 0.95rem;
+  text-align: center;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.guestbook-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.input-group label {
+  font-weight: bold;
+  color: var(--color-primary);
+  font-size: 0.95rem;
+  margin-left: 5px;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid var(--color-tertiary);
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.8);
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 10px rgba(255, 107, 107, 0.2);
+  background: white;
+}
+
+.submit-btn {
+  padding: 15px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  background: var(--color-primary);
+  transition: background 0.3s;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+}
+
+.submit-btn.submitting {
+  background: var(--color-accent);
+  cursor: wait;
+}
+
+.submit-btn.success {
+  background: #4caf50;
+  cursor: default;
+}

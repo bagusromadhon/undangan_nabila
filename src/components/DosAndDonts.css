@@ -1,0 +1,75 @@
+.rules-container {
+  padding: 30px 20px;
+}
+
+.rules-title {
+  color: var(--color-primary);
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.rules-subtitle {
+  color: var(--color-accent);
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.rules-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.rule-card {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.rule-card.do {
+  border-top: 4px solid #34a853;
+}
+
+.rule-card.dont {
+  border-top: 4px solid #ea4335;
+}
+
+.rule-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.rule-status {
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.rule-card.do .rule-status {
+  color: #34a853;
+}
+
+.rule-card.dont .rule-status {
+  color: #ea4335;
+}
+
+.rule-icon {
+  font-size: 24px;
+}
+
+.rule-card h3 {
+  font-size: 0.95rem;
+  color: var(--color-text);
+  margin-bottom: 5px;
+}
+
+.rule-card p {
+  font-size: 0.8rem;
+  color: #666;
+  line-height: 1.4;
+}

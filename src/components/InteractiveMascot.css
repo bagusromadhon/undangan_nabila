@@ -1,0 +1,39 @@
+.mascot-global-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 1500;
+  overflow: hidden;
+}
+
+.mascot-character {
+  position: absolute;
+  font-size: 50px;
+  cursor: pointer;
+  pointer-events: auto;
+  filter: drop-shadow(0 4px 10px rgba(255, 20, 147, 0.4));
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.flying-fairy {
+  top: 15vh; /* Fly near the top */
+}
+
+.walking-unicorn {
+  bottom: 5vh; /* Walk near the bottom */
+}
+
+.hopping-bunny {
+  bottom: 20vh; /* Hop slightly above the unicorn */
+}
+
+.mascot-particle {
+  position: absolute;
+  font-size: 24px;
+  pointer-events: none;
+  z-index: 1501;
+}

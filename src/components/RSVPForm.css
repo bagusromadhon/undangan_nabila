@@ -1,0 +1,84 @@
+.rsvp-section {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(0deg, #ffe6f2 0%, #fff0f5 100%);
+}
+
+.rsvp-container {
+  width: 100%;
+  max-width: 500px;
+  padding: 40px;
+  text-align: center;
+}
+
+.rsvp-container h2 {
+  color: var(--color-primary);
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.rsvp-container p {
+  color: var(--color-accent);
+  margin-bottom: 30px;
+}
+
+.rsvp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: var(--color-text);
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px 15px;
+  border: 2px solid rgba(255, 105, 180, 0.2);
+  border-radius: 10px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.8);
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--color-primary);
+}
+
+.submit-btn {
+  background: linear-gradient(45deg, var(--color-primary), var(--color-accent));
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  font-family: var(--font-body);
+  box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+}
+
+.success-message {
+  padding: 40px 20px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 15px;
+  color: var(--color-accent);
+}

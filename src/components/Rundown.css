@@ -1,0 +1,55 @@
+.rundown-container {
+  padding: 30px 20px;
+}
+
+.strict-time-card {
+  border: 3px solid #ff4444;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.rundown-title {
+  color: #ff4444;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.time-warning-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+}
+
+.warning-icon {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.warning-text {
+  font-size: 1.2rem;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+.warning-text strong {
+  color: #ff4444;
+  font-size: 1.4rem;
+}
+
+.warning-subtext {
+  font-size: 1rem;
+  color: var(--color-text);
+  line-height: 1.6;
+  padding: 15px;
+  background: #ffeeee;
+  border-radius: 10px;
+  border-left: 4px solid #ff4444;
+}
+
+.warning-subtext strong {
+  color: #cc0000;
+  font-size: 1.2rem;
+}

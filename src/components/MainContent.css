@@ -1,0 +1,121 @@
+.main-scrolling-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 20px 80px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px; /* Space between sections */
+  z-index: 5;
+  position: relative;
+}
+
+section {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 8px 32px 0 rgba(255, 20, 147, 0.15);
+  border-radius: 20px;
+  padding: 30px 20px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+}
+
+/* Header */
+.section-header {
+  text-align: center;
+  margin-top: 20px;
+}
+.unicorn-icon-huge {
+  font-size: 80px;
+  margin-bottom: 10px;
+  filter: drop-shadow(0 5px 10px rgba(0,0,0,0.1));
+}
+.main-title {
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.8);
+  margin-bottom: 15px;
+}
+.main-subtitle {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: rgba(255,255,255,0.6);
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Letter Card */
+.letter-card {
+  background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(255,240,245,0.9));
+  border-left: 5px solid var(--color-primary);
+  text-align: left;
+  padding: 30px;
+}
+.letter-card .pin {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 30px;
+}
+.letter-card h3 {
+  color: var(--color-accent);
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  text-align: center;
+}
+.letter-card p {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+.signature {
+  display: block;
+  text-align: right;
+  font-weight: bold;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+}
+
+/* Dresscode */
+.dresscode-card h2 {
+  color: var(--color-accent);
+  margin-bottom: 10px;
+}
+.clothes-icons {
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+/* Footer */
+.main-footer {
+  text-align: center;
+  margin-top: 40px;
+  padding-bottom: 40px;
+}
+.main-footer h2 {
+  color: var(--color-primary);
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 3px rgba(255,255,255,0.8);
+}
