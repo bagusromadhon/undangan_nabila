@@ -9,6 +9,9 @@ const Envelope = ({ onOpen }) => {
   const handleOpen = () => {
     setIsOpen(true);
     
+    // Play background music synchronously on user click to satisfy iOS requirements
+    window.dispatchEvent(new CustomEvent('playBgMusic'));
+    
     // Massive Confetti effect
     const duration = 4000;
     const end = Date.now() + duration;

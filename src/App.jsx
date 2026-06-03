@@ -25,7 +25,7 @@ function App() {
       <Decorations />
       {isOpened && <PoppingBubbles />}
       {isOpened && <InteractiveMascot />}
-      {isOpened && <AudioPlayer />}
+      <AudioPlayer isVisible={isOpened} />
 
       <AnimatePresence mode="wait">
         {!isOpened && (
